@@ -1,0 +1,38 @@
+# Experiment 4: Midpoint Circle Generation Algorithm
+
+### 1. Aim
+To implement the Midpoint Circle Generation Algorithm for drawing a circle with a given center (xc, yc) and radius r.
+
+### 2. Objective
+- To understand the Midpoint Circle Generation Algorithm.
+- To generate circle pixels using a decision parameter.
+- To use symmetry to draw all eight octants of a circle.
+
+### 3. Theory
+The Midpoint Circle Generation Algorithm is a computer graphics algorithm used to draw a circle efficiently. It uses a decision parameter to determine the next pixel position that is closest to the actual circle.
+
+The algorithm calculates points in the first octant and uses eight-way symmetry to generate the remaining points of the circle.
+
+The initial decision parameter is:
+
+p = 1 - r
+
+If p is less than zero, the next pixel is selected by increasing x. Otherwise, x is increased and y is decreased.
+
+This process continues until x becomes greater than or equal to y.
+
+### 4. Algorithm
+1. Input the center coordinates (xc, yc) and radius r.
+2. Initialize x = 0, y = r and p = 1 - r.
+3. Calculate the first pixel position.
+4. Plot the eight symmetric points of the circle.
+5. If p is less than zero, update p = p + 2x + 3.
+6. Otherwise, update p = p + 2(x - y) + 5 and decrease y by 1.
+7. Increase x by 1 and repeat until x becomes greater than y.
+8. Display the complete circle.
+
+### 5. Output
+A circle is displayed on the graphics screen using the given center coordinates and radius.
+
+### 6. Conclusion
+Thus, the Midpoint Circle Generation Algorithm was successfully implemented using C programming to draw a circle with a given center and radius.
